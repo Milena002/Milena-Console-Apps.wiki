@@ -1,6 +1,6 @@
 
 # Wiki Home Page: 
-Student Name: Milena Michalska ID: 22143664
+# Student Name: Milena Michalska ID: 22143664
 ## Course: BSc  (Hons) Computing and Web Development
 I'm interestig in computer science, especially the visual part of it (Front-end).🎨👩‍💻
 ## CO453 Lesson : Thu 09:00 Nicholas
