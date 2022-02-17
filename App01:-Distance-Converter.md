@@ -37,10 +37,11 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## UML Design
 ### Activity Diagram
-*The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+This is my UML Diagram:
+![Activity Diagram](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/App01/screenshots%20and%20helpers/diagram.png)
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+This is my App1 Class Diagram:
+ 
 
 ## Required Screen Shots
 ### Screen Shot 1 
