@@ -38,7 +38,7 @@ Only one of the the following features is required to achieve an outstanding app
 ## UML Design
 ### Activity Diagram
 This is my UML Diagram:
-![Activity Diagram](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/App01/screenshots%20and%20helpers/diagram.png)
+![Activity Diagram](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/diagram.png)
 ### Class Diagram
 This is my App1 Class Diagram:
  
