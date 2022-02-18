@@ -47,7 +47,7 @@ This is my App1 Class Diagram:
 ### Screen Shot 1 
 One Sample Conversion with valid data
 
-![Screen Shot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/App01/screenshots%20and%20helpers/screenshot1.png)
+![Screen Shot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/screenshot_1.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
