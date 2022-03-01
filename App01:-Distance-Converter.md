@@ -41,6 +41,7 @@ This is my UML Diagram:
 ![Activity Diagram](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/diagram.png)
 ### Class Diagram
 This is my App1 Class Diagram:
+###                            
 ![class diagram](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/class_diagram_app1.png)
  
 
