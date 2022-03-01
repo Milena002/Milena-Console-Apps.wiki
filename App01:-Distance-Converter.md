@@ -67,6 +67,9 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working:
 
+![Screen Shot4](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/screenshot%204.png)
+
+
 
 
 ## Feature Testing
