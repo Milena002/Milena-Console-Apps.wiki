@@ -61,6 +61,7 @@ and the system display a sensible error message and prompts the user again.
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice. (In my case choice 8 should lead to an error message and repeated request for a choice.)
+
 ![Screen Shot3](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/screenshot%203.png)
 
 ### Screen Shot 4
