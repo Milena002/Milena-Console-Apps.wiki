@@ -99,6 +99,12 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 Here is list of improvements or limitations of the App01:
+1. Could be added Graphical User Interface.
+2. Could be added more units and not only units for distance, but also weight, volume etc.
+3. Improvement, Extension or limitation
+4. Improvement, Extension or limitation
+5. Improvement, Extension or limitation
+
 
 1.Could be added Graphical User Interface.
 2. Could be added more units and not only units for distance, but also weight, volume etc.
