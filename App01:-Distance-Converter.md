@@ -103,7 +103,7 @@ Here is list of improvements or limitations of the App01:
  2. Could be added more units and not only units for distance, but also weight, volume etc.
  3. Improvement for rounding every number to 3 places after the dot.
  4. The code should be generalized and universal for every unit.    
-5. Improvement, Extension or limitation                                                                                  
- 5.The program should run as many times that we want to change the units.
+5. The program should run as many times as user want to change the distance or other measurements between units.                                                                             
+
 
 
