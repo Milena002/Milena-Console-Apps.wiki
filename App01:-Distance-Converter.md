@@ -83,24 +83,24 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560 |ok |
+| 02 | Feet to Miles | feet = 10560 | 2.0 |2.0  | ok|
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.69 | ok|
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 |2.0  |ok |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 |6.56168  |ok |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 |2.0  |ok |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message to choose correct value & repeat  | ok|
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Error Message to choose correct value & repeat |ok |
+| 03 | Invalid unit choice | choice = 55 | Error Message  & repeat | Error Message to choose the correct option from the list & repeat |ok |
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+Here is list of improvements or limitations of the App01:
+1.Could be added Graphical User Interface.
+2. Could be added more units and not only units for distance, but also weight, volume etc.
+3. Improvement for rounding every number to 3 places after the dot.
+4.The code should be generalized and universal for every unit.
+5.The program should run as many times that we want to change the units.
