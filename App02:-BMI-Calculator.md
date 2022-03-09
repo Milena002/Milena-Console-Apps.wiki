@@ -49,15 +49,16 @@ Here is the UML Class Diagram for App2 BMI Calculator:
 ![UML class diagram]()
 ## Testing
 ### Console Screen Shots
-*The student should add one or more example screen shot(s) here which shows the application from start to finish*
+Here is screenshot from console what the app working:
 1. Starting the Application
 2. Inputting values
 3. Outputting results
-4. Displaying a message to BAME groups    
+4. Displaying a message to BAME groups   
+ 
 
    
 
-![BMI Calculator]()    
+![BMI Calculator](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/bmicalculator.png)    
 
 
 ### BMI Chart Used
