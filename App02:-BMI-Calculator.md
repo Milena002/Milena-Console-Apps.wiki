@@ -68,6 +68,7 @@ Here is screenshot from console what the app working:
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
+|M E T R I C         U N I T S : |
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | BMI=17.23 | OK |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | BMI=17.84 | OK |
 | 03 | Normal weight min | height = 1.676, weight = 54.5 | BMI = 18.5 | BMI=     | OK |
@@ -80,6 +81,7 @@ Here is screenshot from console what the app working:
 | 10 | Obese class II max | height = 1.549, weight = 97.4 | BMI = 39.9 | BMI=     | OK |
 | 11 | Obese class III min| height = 1.524, weight = 93.4 | BMI = 40.0 | BMI=     | OK |
 | 12 | Obese class III max | height = 1.524, weight = 100.0 | BMI = 42.5 | BMI=     | OK |
+|
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
