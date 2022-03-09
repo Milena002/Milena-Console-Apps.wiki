@@ -68,7 +68,7 @@ Here is screenshot from console what the app working:
 ### Black Box **OR** Unit Tests 
 #Metric units black box testing: (height in metres , weight in kilograms)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|----------------------------|------|------|------|
+|:---:|-----|----------------------------|------------|------|------|
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | BMI=17.23 | OK |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | BMI=17.84 | OK |
 | 03 | Normal weight min | height = 1.676, weight = 54.5 | BMI = 18.5 | BMI=     | OK |
