@@ -66,9 +66,9 @@ Here is screenshot from console what the app working:
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 
 ### Black Box **OR** Unit Tests 
+#Metric units black box testing: (height in metres , weight in kilograms)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-#Metric units black box testing:
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | BMI=17.23 | OK |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | BMI=17.84 | OK |
 | 03 | Normal weight min | height = 1.676, weight = 54.5 | BMI = 18.5 | BMI=     | OK |
@@ -81,15 +81,30 @@ Here is screenshot from console what the app working:
 | 10 | Obese class II max | height = 1.549, weight = 97.4 | BMI = 39.9 | BMI=     | OK |
 | 11 | Obese class III min| height = 1.524, weight = 93.4 | BMI = 40.0 | BMI=     | OK |
 | 12 | Obese class III max | height = 1.524, weight = 100.0 | BMI = 42.5 | BMI=     | OK |
-|
+
+#Universal units black box testing: (height in feet, weight in pounds)
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Underweight min | height = 5.4 , weight = 100 | BMI = 17 | BMI=17.23 | OK |
+| 02 | Underweight max | height = 5.4 , weight = 105 | BMI = 18 | BMI=17.84 | OK |
+| 03 | Normal weight min | height = 5.6, weight = 120 | BMI = 18.5 | BMI=     | OK |
+| 04 | Normal weight max | height = 5.6, weight = 154 | BMI = 24.9 | BMI=     | OK |
+| 05 | Overweight min | height = 5.4, weight = 150 | BMI = 25 | BMI=     | OK |
+| 06 | Overweight max | height = 5.4, weight = 171| BMI = 29.9 | BMI=     | OK |
+| 07 | Obese class I min | height = 5.3, weight = 170| BMI = 30 | BMI=     | OK |
+| 08 | Obese class I max | height = 5.3, weight = 197| BMI = 34.9 | BMI=     | OK |
+| 09 | Obese class II min | height = 5.1, weight = 185| BMI = 35 | BMI=     | OK |
+| 10 | Obese class II max | height = 5.1, weight = 213 | BMI = 39.9 | BMI=     | OK |
+| 11 | Obese class III min| height = 5.0, weight =206  | BMI = 40.0 | BMI=     | OK |
+| 12 | Obese class III max | height = 5.0, weight = 217 | BMI = 42.5 | BMI=     | OK |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Mobile version of application and front-end.
+2. More options to calculate BMI for kids or older people.
+3. Calculate BMI by gender and sport actvity. 
+4. More feedback about health information after calculating BMI, for example "Your BMI is Obese class I, You should go to the doctor or ask Dietician for a diet plan."
+5. More universal and generalised methods for every people.
