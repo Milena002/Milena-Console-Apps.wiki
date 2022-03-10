@@ -82,21 +82,21 @@ Here is screenshot from console what the app working:
 | 11 | Obese class III min| height = 1.524, weight = 93.4 | BMI = 40.0 | BMI=40.21     | OK |
 | 12 | Obese class III max | height = 1.524, weight = 100.0 | BMI = 43 | BMI= 43.06   | OK |
 
-#Universal units black box testing: (height in feet, weight in pounds)
+#Universal units black box testing: (height in feet, weight in  stones and pounds)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 5.4 , weight = 100 | BMI = 17 | BMI=17.23 | OK |
-| 02 | Underweight max | height = 5.4 , weight = 105 | BMI = 18 | BMI=17.84 | OK |
-| 03 | Normal weight min | height = 5.6, weight = 120 | BMI = 18.5 | BMI=     | OK |
-| 04 | Normal weight max | height = 5.6, weight = 154 | BMI = 24.9 | BMI=     | OK |
-| 05 | Overweight min | height = 5.4, weight = 150 | BMI = 25 | BMI=     | OK |
-| 06 | Overweight max | height = 5.4, weight = 171| BMI = 29.9 | BMI=     | OK |
-| 07 | Obese class I min | height = 5.3, weight = 170| BMI = 30 | BMI=     | OK |
-| 08 | Obese class I max | height = 5.3, weight = 197| BMI = 34.9 | BMI=     | OK |
-| 09 | Obese class II min | height = 5.1, weight = 185| BMI = 35 | BMI=     | OK |
-| 10 | Obese class II max | height = 5.1, weight = 213 | BMI = 39.9 | BMI=     | OK |
-| 11 | Obese class III min| height = 5.0, weight =206  | BMI = 40.0 | BMI=     | OK |
-| 12 | Obese class III max | height = 5.0, weight = 217 | BMI = 42.5 | BMI=     | OK |
+| 01 | Underweight min | height = 5.4 , weight = 7.2| BMI = 17 | BMI=17.23 | OK |
+| 02 | Underweight max | height = 5.4 , weight = 7.7 | BMI = 18 | BMI=17.84 | OK |
+| 03 | Normal weight min | height = 5.6, weight = 8.8| BMI = 18.5 | BMI=19.37   | OK |
+| 04 | Normal weight max | height = 5.6, weight = 11.0 | BMI = 24.9 | BMI= 24.85    | OK |
+| 05 | Overweight min | height = 5.4, weight = 10.10| BMI = 25 | BMI= 25.74   | OK |
+| 06 | Overweight max | height = 5.4, weight = 12.3| BMI = 29.9 | BMI= 29.35    | OK |
+| 07 | Obese class I min | height = 5.3, weight = 12.2| BMI = 30 | BMI=  30.11   | OK |
+| 08 | Obese class I max | height = 5.3, weight = 14.1| BMI = 34.9 | BMI= 34.89    | OK |
+| 09 | Obese class II min | height = 5.1, weight = 13.3| BMI = 35 | BMI=34.95     | OK |
+| 10 | Obese class II max | height = 5.1, weight = 15.3 | BMI = 39.9 | BMI= 40.24    | OK |
+| 11 | Obese class III min| height = 5.0, weight =14.10  | BMI = 40.0 | BMI=40.23     | OK |
+| 12 | Obese class III max | height = 5.0, weight = 15.7 | BMI = 42.5 | BMI=  42.38   | OK |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
