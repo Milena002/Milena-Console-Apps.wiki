@@ -69,18 +69,18 @@ Here is screenshot from console what the app working:
 #Metric units black box testing: (height in metres , weight in kilograms)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|----------------------------|------------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | BMI=17.23 | OK |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | BMI=17.84 | OK |
-| 03 | Normal weight min | height = 1.676, weight = 54.5 | BMI = 18.5 | BMI=     | OK |
-| 04 | Normal weight max | height = 1.676, weight = 69.1 | BMI = 24.9 | BMI=     | OK |
-| 05 | Overweight min | height = 1.625, weight = 68.2 | BMI = 25 | BMI=     | OK |
-| 06 | Overweight max | height = 1.625, weight = 78.1 | BMI = 29.9 | BMI=     | OK |
-| 07 | Obese class I min | height = 1.6, weight = 77.3| BMI = 30 | BMI=     | OK |
-| 08 | Obese class I max | height = 1.6, weight = 90.0 | BMI = 34.9 | BMI=     | OK |
-| 09 | Obese class II min | height = 1.549, weight = 84,3| BMI = 35 | BMI=     | OK |
-| 10 | Obese class II max | height = 1.549, weight = 97.4 | BMI = 39.9 | BMI=     | OK |
-| 11 | Obese class III min| height = 1.524, weight = 93.4 | BMI = 40.0 | BMI=     | OK |
-| 12 | Obese class III max | height = 1.524, weight = 100.0 | BMI = 42.5 | BMI=     | OK |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | BMI=17.23~17 | OK |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | BMI=17.84 ~18| OK |
+| 03 | Normal weight min | height = 1.676, weight = 54.5 | BMI = 19 | BMI=19.40~19   | OK |
+| 04 | Normal weight max | height = 1.676, weight = 69.1 | BMI = 24.9 | BMI=24.60     | OK |
+| 05 | Overweight min | height = 1.625, weight = 68.2 | BMI = 25 | BMI= 25.83    | OK |
+| 06 | Overweight max | height = 1.625, weight = 78.1 | BMI = 29.9 | BMI=29.8     | OK |
+| 07 | Obese class I min | height = 1.6, weight = 77.3| BMI = 30 | BMI=30.2     | OK |
+| 08 | Obese class I max | height = 1.6, weight = 89 | BMI = 34.9 | BMI= 34.77    | OK |
+| 09 | Obese class II min | height = 1.549, weight = 84.3| BMI = 35 | BMI= 35.13   | OK |
+| 10 | Obese class II max | height = 1.549, weight = 95.5 | BMI = 39.9 | BMI=  39.80   | OK |
+| 11 | Obese class III min| height = 1.524, weight = 93.4 | BMI = 40.0 | BMI=40.21     | OK |
+| 12 | Obese class III max | height = 1.524, weight = 100.0 | BMI = 43 | BMI= 43.06   | OK |
 
 #Universal units black box testing: (height in feet, weight in pounds)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
