@@ -46,7 +46,7 @@ Here is the UML Activity Diagram for App2 BMI Calculator:
 
 ### UML Class Diagram (10 Marks)
 Here is the UML Class Diagram for App2 BMI Calculator:
-![UML class diagram]()
+![UML class diagram](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/class_diagram_app2.png)
 ## Testing
 ### Console Screen Shots
 Here is screenshot from console what the app working:
