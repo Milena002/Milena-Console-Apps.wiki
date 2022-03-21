@@ -31,16 +31,19 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
-
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot1.png)
+![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot2.png)
+![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot3.png)
+![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot4.png)
+![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot5.png)
+![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot6.png)
 
 ### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
+![App03 unit testing](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/unit%20testing%20app3.png)
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. Mobile version of student marks application.
+2. Method to save each student's marks and student's names.
+3. Method to edit the marks.
+4. More properties connected with the marks (for example type of subject, exam etc.)
+5. Option to do student profile for each individual student with his/her marks and final grade.
