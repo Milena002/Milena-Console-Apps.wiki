@@ -26,8 +26,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Design
 ### UML: Use Case Diagram
 ![App03 diagram screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app%20%203%20use%20case%20diagram.png)
-### UML: Class Diagram 
-![App03 class diagram] (https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/uml%20class%20diagram.png)
+### UML: Class Diagram
+![App03 class diagram](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/uml%20class%20diagram.png)
 
 ## Testing
 
