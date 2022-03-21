@@ -37,9 +37,11 @@ The first version of this application will allow a tutor to enter a single mark 
 ![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot2.png)
 ### Output marks option:
 ![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot3.png)
-### Output 
+### Output Statistics of marks:
 ![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot4.png)
+### Output Grade Profile of marks:
 ![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot5.png)
+### Option exit application:
 ![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot6.png)
 
 ### Results of Unit Testing
