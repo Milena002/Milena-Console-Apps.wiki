@@ -31,7 +31,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 
 ### Console Screen Shot
-#Choice of the three apps and then choices for app 3:
+## Choice of the three apps and then choices for app 3:
 ![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot1.png)
 ![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot2.png)
 ![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot3.png)
