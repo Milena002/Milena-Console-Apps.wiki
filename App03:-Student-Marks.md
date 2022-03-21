@@ -25,9 +25,9 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
-*to be inserted by the student*
+![App03 diagram screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app%20%203%20use%20case%20diagram.png)
 ### UML: Class Diagram 
-*to be inserted by the student*
+
 ## Testing
 
 ## Console Screen Shot
