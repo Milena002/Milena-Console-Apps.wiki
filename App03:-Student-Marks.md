@@ -44,7 +44,10 @@ The first version of this application will allow a tutor to enter a single mark 
 ![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot5.png)
 ### Option exit application:
 ![App03 screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app3%20screenshot6.png)
-
+#### I used also Console Helper and here are the screenshots from the error message if I've put! not correct values.
+![App03 errors](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/error1.png)
+![App03 errors](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/error2.png)
+![App03 errors](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/error3.png)
 ### Results of Unit Testing
 ![App03 unit testing](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/unit%20testing%20app3.png)
 ## Evaluation
