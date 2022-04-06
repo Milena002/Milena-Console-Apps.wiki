@@ -11,16 +11,20 @@ If you wish to create a Web version of this app using ASP.NET Core then YOU MUST
 You can if you wish create a web only version (NO CONSOLE APP) which would also count as your extension of the requirements worth around 15% of the marks.  The **Post**, **PhotoPost** and  **MessagePost** classes would form the **Model**, the **Controllers** and **Views** would form the NetworkApp and the **NewsPost** classes. 
 
 You must add any images to an **images** folder (the hmtl naming convention folder names start with lower case letters) inside of the wwwroot folder.  There is no need to add code for users to upload image files.  Although that is an extension that would be needed for a full featured application.
-## Features
+## Basic Features
 The user can:-
 1. Add a message Post to the list of posts.
 2. Add a photo or image Post to the list of posts.
 3. Display all the posts with their comments and likes
-4. Display all the posts for a date/time period (will have to be minutes in the console app)
+4. Use inheritance for all posts
+## Advanced Features
 5. Display all the posts of a particular author
 6. Remove a particular post.
 7. Add comments to a particular post.
 8. Like and unlike a particular post.
+## Outstanding Features
+9. Web Version or Web Front End
+10. Save posts in a database
 ## Design
 ### UML: Use Case Diagram (16 marks)
 *to be inserted by the student*
@@ -28,10 +32,10 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+*Just add a screen shot of the 9 features listed*
 ### Black Box Testing
 *NONE*
-## Evaluation (20 Marks)
+## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
