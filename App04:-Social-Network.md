@@ -33,12 +33,17 @@ The user can:-
 ![Class Diagram](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/class%20diagram%20app4.png)
 ## Testing (18 marks)
 ##Features:
-##1 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-01.png)
-    ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-02.png)
-##2 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-03.png)
-##3 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-04.png)
-    ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-05.png)
-##4 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-06.png)
+##1: Posting a message post:
+ ![screenshot1](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-01.png)
+  ![screenshot2](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-02.png)
+##2: Posting a photo post:
+![screenshot3](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-03.png)
+##3:Removing a message:
+ ![screenshot4](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-04.png)
+ ![screenshot5](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-05.png)
+
+##4:Displaying posts:
+![screenshot6](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-06.png)
 ##5 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-07.png)
 ##6 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-08.png)
     ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-09.png)
