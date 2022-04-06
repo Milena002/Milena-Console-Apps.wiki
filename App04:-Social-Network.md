@@ -33,10 +33,11 @@ The user can:-
 ![Class Diagram](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/class%20diagram%20app4.png)
 ## Testing (18 marks)
 ### Screenshots of Features done:
-##1: Posting a message post:
+### 1: Posting a message post:
+
  ![screenshot1](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-01.png)
   ![screenshot2](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-02.png)
-##2: Posting a photo post:
+### 2: Posting a photo post:
 ![screenshot3](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-03.png)
 ##3:Removing a message:
  ![screenshot4](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-04.png)
