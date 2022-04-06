@@ -29,17 +29,17 @@ The user can:-
 ### UML: Use Case Diagram (16 marks)
 ![use case diagram](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/use%20case%20diagram%204.png)
 ### UML: Class Diagram (14 marks)
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+
+![Class Diagram](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/class%20diagram%20app4.png)
 ## Testing (18 marks)
 *Just add a screen shot of the 9 features listed*
 ### Black Box Testing
 *NONE*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Web version of Social Network App.
+2. Improvement of set an account for new users.
+3. Option to share someone's post.
+4. Extension about the main page of the Social Network App and users' personal pages.
+5. Option to follow specific users.
 
