@@ -32,7 +32,19 @@ The user can:-
 
 ![Class Diagram](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/class%20diagram%20app4.png)
 ## Testing (18 marks)
-*Just add a screen shot of the 9 features listed*
+##Features:
+##1 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-01.png)
+    ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-02.png)
+##2 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-03.png)
+##3 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-04.png)
+    ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-05.png)
+##4 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-06.png)
+##5 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-07.png)
+##6 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-08.png)
+    ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-09.png)
+##7 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-10.png)
+##8 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-11.png)
+##9 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-12.png)
 ### Black Box Testing
 *NONE*
 ## Evaluation (10 Marks)
