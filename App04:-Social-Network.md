@@ -39,18 +39,23 @@ The user can:-
   ![screenshot2](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-02.png)
 ### 2: Posting a photo post:
 ![screenshot3](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-03.png)
-##3:Removing a message:
+### 3:Removing a message:
  ![screenshot4](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-04.png)
  ![screenshot5](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-05.png)
 
-##4:Displaying posts:
+### 4:Displaying posts:
 ![screenshot6](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-06.png)
-##5 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-07.png)
-##6 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-08.png)
-    ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-09.png)
-##7 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-10.png)
-##8 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-11.png)
-##9 ![screenshot](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-12.png)
+### 5: Display posts by author:
+ ![screenshot7](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-07.png)
+### 6: Add comments to the posts:
+ ![screenshot8](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-08.png)
+    ![screenshot9](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-09.png)
+### 7: Like the post:
+ ![screenshot10](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-10.png)
+### 8: Unlike the post: 
+![screenshot11](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-11.png)
+### 9: Quit Social Network App:
+ ![screenshot12](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app4-12.png)
 ### Black Box Testing
 *NONE*
 ## Evaluation (10 Marks)
