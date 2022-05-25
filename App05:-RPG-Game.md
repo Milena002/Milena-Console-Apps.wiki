@@ -9,9 +9,9 @@ The game is set in a forest glade, with adventure music, sounds symbolizing arro
 or    
 [ App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)
    
-![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
+![MonoGame](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/screen.png)
 # General Requirements (16 Marks) 
-*The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
+
 
 The game must contain the following general features
 1. The player can move a character around the screen to accomplish some objective.
