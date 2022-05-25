@@ -1,11 +1,9 @@
 # Introduction
-This app will a create a simple 2D game similar to PacMan where the player moves a character around the screen eating, picking up or shooting some item, whilst other actors (objects that also move around) hinder or get in the way of the player's character completing their mission.    
+This app will create a simple 2D game which is called Hansel And Gretel inspired by the fairy tale Hansel and Gretel written by the Brothers Grimm. It is supposed to be a simple game that shows the way of children through the forest. My idea for the game is that the player has to shoot the witches and score as many points as possible before the witches get to him. The idea of killing the witch with hearts symbolises that Hansel and Gretel are good characters, and witches are bad characters.
+The game is set in a forest glade, with adventure music, sounds symbolizing arrows and sounds of killing an evil witch flying on the broomstick.
+# Be careful of the Baba Yaga!!!🧙‍♀️💀
 
-The app must be developed using Visual Studio, C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox.  If you are working on a Mac with IOS please watch the first 7 minutes of [Getting Started with MonoGame using Visual Studio for Mac](https://www.youtube.com/watch?v=Hxo9A0-qcVo&ab_channel=TheDarksideofMonoGame)
 
-[Please watch the following YouTube Video Series over the Easter Break](https://github.com/BNU-CO453/ConsoleApps15/wiki/Introduction-to-MonoGame)     
-
-Come back from Easter with a selected game outline.   You can start the game from scratch with a new MonogGame project (see the videos for week 9) or take a copy of this 
 
 [ App05 MonoGame Template created by Derek and Andrei by clicking on the **Use this Template** Button](https://github.com/BNU-CO453/App05MonoGame) 
 or    
