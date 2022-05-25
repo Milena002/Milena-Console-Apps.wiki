@@ -52,8 +52,8 @@ The majority of the marks > 70% are for a simple working game.
 *An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Two options for the players - player 1 Hansel and player 2 Gretel
+2. More moving items - my next future idea is to add extra points by collecting sweets around the forest.
+3. Make game harder - add some improvements with dangerous animals (wolves) which after touching this animals by the player, player would be death = game over. 
+4. Walking around the game everywhere - up, down as well. 
+5. Add more buttons to the game to navigate in the game pannel.
