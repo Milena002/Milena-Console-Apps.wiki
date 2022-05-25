@@ -37,7 +37,7 @@ The majority of the marks > 70% are for a simple working game.
 # Game Use Case Diagram (20 Marks)
 ![use case](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/use%20case%20diagram%20app5.png)
 # Use Case Descriptions (20 Marks)
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+![use case descriptions](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/app%205%20use%20case%20descriptions.png)
 # Game Class Diagram (10 marks)
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
 # Game Class Diagram (10 marks)
