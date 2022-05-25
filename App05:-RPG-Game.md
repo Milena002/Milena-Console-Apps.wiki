@@ -45,11 +45,13 @@ The majority of the marks > 70% are for a simple working game.
 # Game Testing
 ## Example Finished Game
 ![MonoGame](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/screen.png)
-## Screen Shots (16 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+## ScreenShots (16 Marks)
+![1](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/1.png)
+![2](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/2.png)
+![3](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/4.png)
+![4](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/3.png)
 ## Game Walkthrough (46 Marks awarded in Testing)
-*A live demonstration or video of winning the game*
-*An live demonstration or video example of loosing the game*
+
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Two options for the players - player 1 Hansel and player 2 Gretel
