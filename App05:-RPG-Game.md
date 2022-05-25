@@ -44,7 +44,7 @@ The majority of the marks > 70% are for a simple working game.
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 # Game Testing
 ## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
+![MonoGame](https://github.com/Milena002/Milena-Console-Apps/blob/master/ConsoleAppProject/Images/screen.png)
 ## Screen Shots (16 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 ## Game Walkthrough (46 Marks awarded in Testing)
