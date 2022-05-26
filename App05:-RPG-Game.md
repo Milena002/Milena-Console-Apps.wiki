@@ -1,5 +1,6 @@
 # Introduction
 This app will create a simple 2D game which is called Hansel And Gretel inspired by the fairy tale Hansel and Gretel written by the Brothers Grimm. It is supposed to be a simple game that shows the way of children through the forest. My idea for the game is that the player has to shoot the witches and score as many points as possible before the witches get to him. The idea of killing the witch with hearts symbolises that Hansel and Gretel are good characters, and witches are bad characters.
+![photo](https://www.stpetersnewman.co.uk/wp-content/uploads/2016/11/hansel-and-gretel.jpg)
 The game is set in a forest glade, with adventure music, sounds symbolizing arrows and sounds of killing an evil witch flying on the broomstick.
 # Be careful of the Baba Yaga!!!🧙‍♀️💀
 
